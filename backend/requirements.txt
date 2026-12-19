@@ -6,3 +6,7 @@ sqlalchemy
 psycopg[binary]
 pydantic-settings
 alembic
+pytest
+httpx
+python-multipart
+pandas
